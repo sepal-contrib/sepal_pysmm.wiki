@@ -147,8 +147,8 @@ After the download is complete, we can apply a robust methodology for image filt
 
         <p align="center"><img width="600px" src="https://raw.githubusercontent.com/openforis/sepal_pysmm/master/doc/img/wiki/4.3.5.7.PNG"/></p>
  
-        1. Processors: by default, the module will display the number of processors that are active in the current instance session and will perform the stack-composed with all of them, however, in order to test the best benchmark to the specific stack, this number could be changed within the advanced settings tab.
-        2. Chunks: the number in the chunk specifies the shape of the array that will be processed in parallel over the different processors. i.e., if 180 is the specified number of chunks, then the stack-composed module will divide the input image into several small square pieces of 180 pixels with its shape, for more information about how to select the best chunk shape, follow the dask documentation.
+        1. **Processors**: by default, the module will display the number of processors that are active in the current instance session and will perform the stack-composed with all of them, however, in order to test the best benchmark to the specific stack, this number could be changed within the advanced settings tab.
+        2. **Chunks**: the number in the chunk specifies the shape of the array that will be processed in parallel over the different processors. i.e., if 180 is the specified number of chunks, then the stack-composed module will divide the input image into several small square pieces of 180 pixels with its shape, for more information about how to select the best chunk shape, follow the dask documentation.
     8. Once the settings are specified, click on the ‘Calculate statistics’ button.
     9. After selecting the temporal range to run the analysis and parameter to calculate, the images that are processed are listed, along with the date of the imagery. 
  
